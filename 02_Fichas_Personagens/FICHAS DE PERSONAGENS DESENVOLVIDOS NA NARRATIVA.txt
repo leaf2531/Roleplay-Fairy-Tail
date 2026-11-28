@@ -7617,6 +7617,8 @@ E, se for verdade, é também a pior notícia possível.
 *O Déspota · O Príncipe da Carnificina · O Primeiro Imperador dos Dragões Celestiais*
 *Documento de uso exclusivo do mestre. Cinco criaturas na criação sabem o que está escrito na Parte I, e três delas são os Três.*
 
+> ⚠️ **NOTA DE CONTINUIDADE — APARÊNCIA REVISTA (nov/2026).** A aparência anterior desta ficha (a aberração de postura errada, rosto rachado, pescoço torto e asas desfeitas em tiras que arrastavam no chão) está **cancelada** e não deve ser usada em nenhum capítulo daqui em diante. Vale a Parte III. Onde capítulos antigos (Atos II e VII) descrevem o Vorgath com a aparência anterior, esta ficha prevalece. A coisa quebrada nele não está mais no corpo: está na forma. **Ele não consegue voltar a ser dragão.**
+
 ---
 
 ## I — A VERDADE
@@ -7649,7 +7651,7 @@ O que se sabe é o seguinte, e vem de duas testemunhas que nunca mais tocaram no
 
 E não foi rápido. Os Três **assistiram** — sem poder intervir, porque intervir naquele fundo significa soltar o que está lá — à maior criação deles ser **profanada de dentro para fora**, ao longo de um tempo que não se mede, e não puderam fazer absolutamente nada além de olhar.
 
-E o que restou foi uma carcaça pálida, cheia de agonia, de danação, e de um **ódio que não tinha alvo e que precisava desesperadamente de um**.
+E o que restou foi o mesmo corpo de imperador, inteiro, perfeito e pior: profanado por dentro, cheio de agonia, de danação, e de um **ódio que não tinha alvo e que precisava desesperadamente de um**, e trancado para sempre na forma de guerra.
 
 E, quando aquilo terminou, existia o primeiro Príncipe.
 
@@ -7669,17 +7671,51 @@ E, quando aquilo terminou, existia o primeiro Príncipe.
 
 ## III — APARÊNCIA
 
-**Ele é uma aberração, e a palavra é técnica.**
+**Ele é o que os dragões chamam de forma de guerra. E é a única forma que lhe restou.**
+
+### O que está quebrado
+
+Todo Dragão Celestial tem mais de um corpo. A forma verdadeira, colossal, de dragão. A forma reduzida. A forma humanoide. E a **forma de guerra**: o dragão de pé, em armadura dracônica completa, que Impêros veste para lutar e Safina veste para matar, e que os dois dispensam quando a luta acaba.
+
+Vorgath foi o primeiro a vestir aquela forma. Foi ele quem a inventou, quando ainda era o Imperador e conduzia a primeira guerra do universo.
+
+E, quando voltou do fundo de Kharoth, **não conseguiu mais tirá-la.**
+
+Não há ferida, não há rachadura, não há nada torto. O corpo dele é perfeito, e é essa a crueldade. A coisa que o profanou não lhe arrancou uma escama: **trancou-o na forma de lutar** e jogou fora a chave das outras. O primeiro Imperador dos dragões nunca mais foi dragão. Há bilhões de anos está de armadura, de pé, pronto para uma guerra, porque não sabe mais ser outra coisa.
+
+É por isso que a Guerra Eterna lhe cai tão bem. É por isso, também, que ele nunca descansa.
+
+*(Às vezes, sozinho, ele tenta. A armadura acende por dentro, as placas rangem, o corpo inteiro força na direção de uma forma que ele lembra e não alcança. E nada acontece. Nenhum Príncipe jamais viu isso.)*
 
 ### A estrutura
 
-**Nove metros** de dragão humanoide de pé, e a primeira coisa que se percebe não é o tamanho: é que a **postura está errada**.
+**Nove metros** de dragão humanoide de pé, e a primeira coisa que se percebe não é o tamanho: é a **postura**.
 
-A coluna curva para trás em vez de para a frente, o que faz o peito projetar-se e a cabeça pender. Os ombros são altos demais, quase à altura do crânio. Os braços são compridos demais para a proporção, e as mãos — cinco dedos, o que é pior do que se fossem garras — alcançam abaixo do joelho. E os joelhos dobram **para o lado que não existe** em anatomia nenhuma.
+Ereta. Absolutamente ereta, de ombros largos e abertos, peito alto, queixo erguido, com a imobilidade de quem passou bilhões de anos sendo a coisa mais alta de qualquer sala. O corpo é de proporção perfeita e de uma densidade que o chão sente: tórax maciço, braços longos e pesados de músculo, pernas de dragão dobradas para trás no tornozelo, e cada passo fecha no chão quatro garras de ferro negro. A cauda é longa, coberta de placas, e termina numa lâmina serrilhada.
 
-Quem olha para ele por três segundos sente náusea. E a náusea não é do sangue: é de o corpo tentar processar proporções que não fecham e falhar.
+As mãos têm **cinco dedos**, o que é pior do que se fossem patas, e terminam em garras negras do comprimento de uma espada curta. Ele nunca carregou arma. A criatura que inventou a forma de guerra não precisa de uma.
 
-Ele **não anda**: arrasta. Cada passo raspa o chão, e o som que aquilo faz é o mesmo da voz dele, que é a coisa que faz Príncipes desviarem o olhar.
+Ele não arrasta nada. **Anda como um imperador anda**: devagar, porque o mundo espera.
+
+### O pescoço e a cabeça
+
+O pescoço é **proporcional e forte**, coberto por um gorjal de placas sobrepostas, e segura a cabeça alta, sempre. Aquela cabeça não se curva para ninguém.
+
+É uma cabeça de dragão: focinho longo, mandíbula pesada cheia de presas irregulares, e o rosto coberto por **placas negras fundidas ao crânio**, como um elmo que cresceu em vez de ter sido forjado. Não há viseira. Os olhos ficam fundos entre as placas, **dois pontos de luz vermelha, sem íris e sem pupila**, e a mesma luz escapa por entre os dentes quando ele abre a boca, como de uma fornalha com a porta mal fechada.
+
+Da testa e das têmporas nascem **chifres**, muitos, longos, varridos para trás, os do centro maiores que os outros, abertos em leque. Ninguém em Kharoth diz em voz alta que aquilo tem forma de coroa. Todos veem.
+
+*(Uma vez a cada tanto, a cabeça vira um grau para a direita, como quem escuta alguma coisa que ninguém mais ouve. E é exatamente isso que está acontecendo.)*
+
+### A armadura
+
+Completa, da cabeça à ponta da cauda, e **fundida ao corpo**. Não é vestida. É a pele dele, agora.
+
+Foi a armadura de guerra do primeiro Imperador dos dragões, e ainda dá para ver o que ela foi. Tem o desenho das armaduras de Impêros e de Safina, a mesma escola e a mesma mão: placas largas e sobrepostas, ombreiras altas, manoplas de garra, e **gemas** cravadas no peito, nos ombros, nos joelhos e nas manoplas.
+
+Só que **negra**. Negra como ferro que passou tempo demais no fogo, com reflexo de obsidiana onde a luz bate. Cada borda virou serrilha, cada junta virou espinho, e ao longo da coluna sobe uma crista de lâminas. A filigrana que um dia correu pelas placas virou **veios vermelhos**, finos, que acendem e apagam devagar, fora de ritmo com qualquer coisa, inclusive com eles mesmos. As gemas têm a cor de **sangue coalhado** e pulsam como coisa viva.
+
+Onde as placas se encontram, nas juntas, aparecem as escamas.
 
 ### A cor
 
@@ -7687,41 +7723,37 @@ Ele **não anda**: arrasta. Cada passo raspa o chão, e o som que aquilo faz é 
 
 É o detalhe mais importante desta descrição e o que deve ser dito por último em cena, sempre, para que o leitor entenda tarde.
 
-Hoje são de **uma cor que não existe** — alguma coisa entre o osso velho, o cinza de carne que parou de circular, e um vermelho fundo que aparece por baixo quando a luz bate errado. E ela **muda conforme o ângulo**, o que é impossível para uma superfície opaca, e ninguém em Kharoth comenta isso.
-
-### O rosto
-
-**Rachado.**
-
-Não ferido, não cicatrizado: **rachado**, como uma peça de porcelana que alguém remontou com raiva. As linhas de fratura atravessam o focinho, a órbita esquerda e metade da mandíbula, e não estão alinhadas — as bordas não encaixam, e há folga entre elas.
-
-E, por dentro das rachaduras, há uma **luz vermelha baça e lenta**, que pulsa fora de ritmo com qualquer coisa, inclusive com ela mesma.
-
-Os olhos são pequenos demais para aquele crânio e não têm íris.
-
-### O pescoço
-
-**Está torto e nunca endireita.** A cabeça fica sempre um pouco inclinada para o lado direito, e o efeito é o de uma coisa que está permanentemente **ouvindo alguma coisa que ninguém mais ouve**.
-
-E é exatamente isso que está acontecendo.
+Hoje são de **uma cor que não existe**: alguma coisa entre o carvão, o ferro velho e um vermelho fundo de sangue antigo, que aparece por baixo quando a luz bate errado. E ela **muda conforme o ângulo**, o que é impossível para uma superfície opaca, e ninguém em Kharoth comenta isso.
 
 ### As asas
 
-Existem e não servem. Dois cotos imensos de estrutura óssea, com a membrana desfeita em tiras compridas que **arrastam no chão atrás dele**, e ele nunca as recolhe, e elas fazem barulho, e é assim que se sabe que ele está chegando.
+Existem, estão inteiras e servem.
 
-### E o peito
+Duas asas de dragão imensas, de ossatura blindada, com espinhos nas articulações e uma garra no alto de cada uma, e membranas grossas, **negras com um fundo vermelho**, atravessadas por veios que acendem quando ele as abre. Abertas, passam de vinte metros de ponta a ponta e escurecem um salão inteiro. Fechadas, caem atrás dele como um manto de guerra.
 
-Entre as placas, do lado esquerdo, uma faixa de escama do tamanho de uma mão aberta que continua **branca e limpa**.
+Ele voa. Raramente. Não precisa ir até nada: as coisas vêm até ele.
 
-Não corrompeu. Não escurece. Não pode ser removida.
+### O peito
+
+Na couraça, do lado esquerdo, há uma **abertura do tamanho de uma mão aberta**. A armadura em volta dela está rachada, como se tivesse tentado crescer por cima e falhado. Lá dentro, uma faixa de escama **branca e limpa**.
+
+Não corrompeu. Não escurece. Não pode ser removida. **A armadura não fecha sobre ela.**
 
 Os Príncipes fingem que não veem.
 
 **Vorgath já arrancou aquilo do próprio peito quatro vezes.** E volta a crescer.
 
+### O que se sente perto dele
+
+O ar esquenta antes de ele entrar, e treme, como em cima de uma estrada no verão. O chão escurece onde ele pisa. Há um cheiro de ferro quente e de sangue velho que não vem de lugar nenhum.
+
+E quem olha para ele por três segundos sente a mão procurar uma arma que não está ali. Não é coragem e não é medo: é o corpo reconhecendo, sem saber como, a primeira coisa que fez guerra.
+
 ### A voz
 
 Não é voz. É o som que sai de um peito quando alguém **arrasta uma coisa pesada por um chão de pedra**, e a coisa está viva.
+
+O corpo dele é perfeito. A voz é a única coisa nele que soa quebrada.
 
 ---
 
@@ -7818,13 +7850,15 @@ Safina é da **Anti-Sylvraeth**, que é a segunda.
 
 **2. Nunca cômico.** A Regra 14.5 do protocolo vale integralmente: perto dele, o riso é sempre o dos mortais reagindo, nunca o dele. Ele não faz piada, não debocha e não se diverte.
 
-**3. A descrição vem em pedaços**, e a informação de que **as escamas foram brancas** é sempre a última.
+**3. A descrição vem em pedaços**: primeiro o tamanho e a postura, depois a armadura, depois a coroa de chifres, e a informação de que **as escamas foram brancas** é sempre a última.
 
-**4. O som chega antes dele.** As tiras de membrana arrastando. Sempre.
+**4. O calor e o som chegam antes dele.** O ar tremendo, e as placas da armadura rangendo umas contra as outras, como o portão de uma fortaleza abrindo devagar. Sempre.
 
 **5. Ele nunca aparece inteiro em Earth Land**, nunca vai aparecer, e é bom que não apareça. O que chega dele é apetite, campeões e o gosto que ele deixou dentro do protagonista.
 
 **6. E, se um dia alguém disser na frente dele a palavra "Imperador" se referindo aos dragões — pare a cena.**
+
+**7. A coisa quebrada não se descreve: se mostra.** Nunca escreva que ele não consegue mudar de forma. Mostre um Dragão Celestial mudando de forma na frente dele, e Vorgath olhando.
 
 ---
 
@@ -7833,11 +7867,37 @@ Safina é da **Anti-Sylvraeth**, que é a segunda.
 1. **A faixa branca.** Alguém — Sylvraeth, provavelmente, porque é a única com coragem e maldade suficientes — vai comentar aquilo em voz alta numa mesa com sete cadeiras.
 2. **Os dois segundos.** O dia em que um Príncipe reparar que ele para quando um guerreiro do Firmamento morre.
 3. **O recipiente.** Vorgath quer de volta o que perdeu. Ele não sabe onde está, mas Kharoth é grande e paciente, e alguém lá embaixo está reconstruindo, pedaço por pedaço, onde aquilo aconteceu há vinte anos.
-4. **E o pior de todos:** o dia em que André Bloodraven descobrir **de quem** é o prazer que ele sente quando alguém sangra.
+4. **A forma presa.** O dia em que Impêros ou Safina mudarem de forma diante dele. Ele vai olhar. Dois segundos, talvez três, como quando um guerreiro do Firmamento morre.
+5. **E o pior de todos:** o dia em que André Bloodraven descobrir **de quem** é o prazer que ele sente quando alguém sangra.
 
 Porque ele suspeita, há anos, que uma parte daquilo seja dele mesmo.
 
 **E a resposta verdadeira é pior do que a suspeita dele.**
+
+---
+
+## IX — PROMPT DE APARÊNCIA
+
+```
+Dark fantasy anime style, in the visual language of Fairy Tail (Hiro Mashima) with a mature, horror-tinged tone, character reference sheet, plain light gray background.
+
+VORGATH, the Prince of Carnage, once the first Emperor of the Celestial Dragons, now a demonic humanoid dragon locked forever in his armored war form. 9 meters tall.
+
+Body: towering, regal humanoid dragon standing perfectly upright, chest out, chin raised, with flawless proportions and immense power; massive broad shoulders and chest, long heavily muscled arms, digitigrade dragon legs ending in four iron-black talons, a long armored tail ending in a serrated blade.
+Neck: strong and PROPORTIONAL, covered in overlapping armored gorget plates, holding the head high.
+Head: a fierce draconic head with a long muzzle and a heavy jaw full of jagged fangs; the face covered by black armor plates fused into the skull, like a helm that grew instead of being forged; deep-set eyes of burning crimson light with no iris and no pupil; the same red furnace-light leaking from between the teeth.
+Horns: many long horns sweeping backward from the brow and temples, the central ones longest, fanned out like an imperial crown fused to the skull.
+Armor: complete draconic plate armor from head to tail tip, fused to the body rather than worn; the design of a noble celestial dragon war armor, but blackened like iron left too long in the fire, with obsidian highlights; every edge serrated, every joint spiked, a crest of blades running down the spine; the old filigree turned into thin glowing blood-red veins; gems the color of clotted blood set in the chest, shoulders, knees and gauntlets, pulsing faintly; armored gauntlets with FIVE long fingers ending in black talons as long as short swords. No weapon.
+Scales: visible only at the joints between plates, dark charcoal with a deep old-blood undertone and a faint iridescent shift.
+The anomaly: on the LEFT side of the chest, a jagged opening in the breastplate the size of an open hand, its edges cracked as if the armor tried and failed to grow over it; inside, a patch of clean, pure WHITE scale glowing faintly, the only white on his entire body.
+Wings: enormous, intact, powerful dragon wings with armored, spiked bone struts and a claw at each wing joint; thick membranes, black with a deep crimson underglow and faintly lit veins; half-folded behind him like a war mantle.
+Aura: heat haze rippling the air around him, drifting embers, dark red mist at his feet, scorched and cracked stone under his talons.
+Presence: cold, contemptuous, predatory, regal and absolutely terrifying; a tyrant and a god of war, not a beast.
+
+Layout: full body front view, back view with wings folded, side profile, and one full body view with wings fully spread. Close-ups: the head in three-quarter view showing the horn crown; the burning eyes and the red light between the fangs; the white scale inside the opening in the breastplate; an armored five-fingered clawed hand. Scale panel: his black silhouette beside a tiny human figure and a small castle, with a 9-meter height marker line.
+
+Negative: broken posture, hunched back, twisted or crooked neck, crooked spine, cracked face, tattered or ragged wings, torn membrane strips, exposed flesh, red tendrils, skinny limbs, rotting, zombie, cute, chibi, white armor, gold armor, holding a weapon, extra characters, text, watermark.
+```
 
 ---
 
